@@ -3,17 +3,19 @@
 An unofficial Raycast extension for recording, navigation, search, and Ask AI in the Voicenotes Mac app.
 No API token needed.
 
+![Recording Setup and Status in Raycast](metadata/voicenotes-controls-status.png)
+
 ## Commands
 
-- **Start Recording** — opens Voicenotes and starts recording.
-- **Stop and Save Recording** — stops recording for saving and transcription.
-- **Cancel Recording** — cancels recording, keeping Voicenotes’ discard confirmation.
-- **Open Dictations** — opens your dictation history.
-- **Open Meetings** — opens your meetings.
-- **Copy Latest Dictation** — copies the newest dictation's full text.
-- **Search Notes** — enter a query to open native search results.
-- **Ask AI** — enter a prompt to submit it in a new Voicenotes chat.
-- **Recording Setup and Status** — checks compatibility, permissions, and recording state.
+- **Start Recording**: opens Voicenotes and starts recording.
+- **Stop and Save Recording**: stops recording for saving and transcription.
+- **Cancel Recording**: cancels recording, keeping Voicenotes’ discard confirmation.
+- **Open Dictations**: opens your dictation history.
+- **Open Meetings**: opens your meetings.
+- **Copy Latest Dictation**: copies the newest dictation's full text.
+- **Search Notes**: enter a query to open native search results.
+- **Ask AI**: enter a prompt to submit it in a new Voicenotes chat.
+- **Recording Setup and Status**: checks compatibility, permissions, and recording state.
 
 ## Install
 
